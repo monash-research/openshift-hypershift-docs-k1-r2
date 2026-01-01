@@ -1,0 +1,23 @@
+aws:
+  private:
+    credsSecret: ""
+    credsSecretKey: ""
+    region: ""
+azure:
+  keyVault:
+    clientId: ""
+externaldns:
+  credsSecret: ""
+  domainFilter: ""
+  googleProject: ""
+  image: ""
+  txtOwnerId: ""
+image: ""
+imagetag: ""
+oidc:
+  s3:
+    credsSecret: ""
+    credsSecretKey: ""
+    name: ""
+    region: ""
+registryOverrides: ""
